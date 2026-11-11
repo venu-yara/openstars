@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openstars"
+version = "0.1.0"
+description = "Open-source reproduction of the CMS Medicare Part C & D Star Ratings, validated against CMS's published results, with a path-to-target planner."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "pandas>=2.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+openstars = "openstars.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["openstars*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
