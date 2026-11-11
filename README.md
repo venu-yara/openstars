@@ -1,4 +1,5 @@
 # openstars
+[![ci](https://github.com/venu-yara/openstars/actions/workflows/ci.yml/badge.svg)](https://github.com/venu-yara/openstars/actions/workflows/ci.yml)
 
 **An open-source reproduction of the CMS Medicare Advantage & Part D Star Ratings, validated
 against CMS's published 2027 results for every rated contract, plus a planner that finds the
